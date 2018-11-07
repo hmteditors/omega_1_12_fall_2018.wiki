@@ -1,0 +1,1 @@
+Non-combining diaeresis: ` ¨ `
