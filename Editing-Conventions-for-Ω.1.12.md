@@ -1,1 +1,1 @@
-Non-combining diaeresis: ` ¨ `
+Non-combining diaeresis: ` ¨ ` (enter *after* the character over which it appears)
