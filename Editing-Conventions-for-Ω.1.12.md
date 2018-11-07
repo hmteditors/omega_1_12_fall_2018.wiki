@@ -1,1 +1,1 @@
-Non-combining diaeresis: ` ¨ ` (enter *after* the character over which it appears)
+Non-combining diaeresis: ` ¨ ` (on MacOS, this is `option-shift-u`. enter *after* the character over which it appears)
